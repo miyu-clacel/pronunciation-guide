@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>発音添削レベル振り分けガイド | ÖSH. English Community</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--gd:#2D5A27;--gm:#4A8C43;--gl:#EAF5E7;--gb:#7BC67A;--bg:#F6FAF5;--td:#1A2B1A;--tm:#4A5E48;--tl:#8AA887;--wh:#fff;--br:#D2E8CD;--sh:0 2px 20px rgba(45,90,39,.10)}
+body{font-family:'DM Sans','Noto Sans JP',sans-serif;background:var(--bg);color:var(--td);line-height:1.65;min-height:100vh}
+.hdr{background:var(--gd);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200}
+.logo{color:#fff;font-weight:700;font-size:19px;letter-spacing:-.5px}
+.logo em{font-style:normal;opacity:.55;font-size:12px;font-weight:400;margin-left:7px}
+.hdr-tag{font-size:10px;font-weight:700;color:var(--gb);border:1px solid var(--gb);border-radius:20px;padding:3px 10px;letter-spacing:.5px;text-transform:uppercase}
+.container{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+.label{display:inline-block;font-size:11px;font-weight:700;color:var(--gd);letter-spacing:1.5px;text-transform:uppercase;border:1.5px solid var(--gd);border-radius:20px;padding:4px 14px;margin-bottom:16px}
+h1{font-size:30px;font-weight:700;color:var(--gd);text-align:center;line-height:1.35;margin-bottom:12px}
+.subtitle{text-align:center;color:var(--tm);font-size:14px;margin-bottom:40px;line-height:1.7}
+.section-title{font-size:18px;font-weight:700;color:var(--gd);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.level-card{background:var(--wh);border:1.5px solid var(--br);border-radius:14px;padding:24px;margin-bottom:16px;box-shadow:var(--sh)}
+.level-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.level-badge{font-size:22px;display:flex;align-items:center;gap:10px}
+.level-name{font-weight:700;font-size:16px;color:var(--gd)}
+.cefr-tag{font-size:10px;font-weight:700;color:var(--tl);border:1px solid var(--br);border-radius:20px;padding:2px 10px}
+.level-access{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.access-badge{font-size:11px;font-weight:600;border-radius:8px;padding:4px 12px;display:inline-flex;align-items:center;gap:5px}
+.access-ok{background:#E8F5E9;color:#2E7D32;border:1px solid #A5D6A7}
+.access-go{background:#FFF8E1;color:#F57F17;border:1px solid #FFE082}
+.access-skip{background:#F3F3F3;color:#888;border:1px solid #DDD}
+.access-free{background:#E3F2FD;color:#1565C0;border:1px solid #90CAF9}
+.level-note{font-size:13px;color:var(--tm);line-height:1.65;padding:10px 14px;background:var(--gl);border-radius:9px;margin-top:8px}
+.level-note strong{color:var(--gd)}
+.how-section{background:var(--wh);border:1.5px solid var(--br);border-radius:14px;padding:24px;margin-top:32px;box-shadow:var(--sh)}
+.how-title{font-size:16px;font-weight:700;color:var(--gd);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.how-list{list-style:none;display:flex;flex-direction:column;gap:12px}
+.how-list li{display:flex;align-items:flex-start;gap:12px;font-size:13.5px;color:var(--tm);line-height:1.6}
+.how-num{width:24px;height:24px;border-radius:50%;background:var(--gd);color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.legend{margin-top:32px;background:var(--wh);border:1.5px solid var(--br);border-radius:14px;padding:24px;box-shadow:var(--sh)}
+.legend-title{font-size:16px;font-weight:700;color:var(--gd);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.legend-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.legend-item{text-align:center;padding:14px 8px;border:1.5px solid var(--br);border-radius:10px;background:var(--bg)}
+.legend-item .lv-icon{font-size:20px;margin-bottom:4px}
+.legend-item .lv-label{font-size:12px;font-weight:700;color:var(--gd);margin-bottom:2px}
+.legend-item .lv-desc{font-size:10.5px;color:var(--tl);line-height:1.4}
+.important{margin-top:32px;padding:20px;border-radius:14px;background:linear-gradient(135deg,#FFF8E1,#FFF3E0);border:1.5px solid #FFE082}
+.important-title{font-size:14px;font-weight:700;color:#E65100;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.important-text{font-size:13px;color:#5D4037;line-height:1.65}
+.text-center{text-align:center}
+@media(max-width:600px){h1{font-size:24px}.legend-grid{grid-template-columns:1fr}.container{padding:32px 16px 60px}}
+</style>
+</head>
+<body>
+<div class="hdr"><div class="logo">ÖSH.<em>English Community</em></div><div class="hdr-tag">発音添削ガイド</div></div>
+<div class="container">
+<div class="text-center"><span class="label">3期 発音添削</span><h1>発音添削<br>レベル振り分けガイド</h1><p class="subtitle">Placement Testの結果に基づいて、<br>提出できる発音添削のレベルが決まります。</p></div>
+<div class="section-title">📋 あなたのレベル別ガイド</div>
+<div class="level-card"><div class="level-header"><div class="level-badge"><span>🧠</span><span class="level-name">脳みそ / 脳みそ+</span></div><span class="cefr-tag">A1〜B1</span></div><div class="level-access"><span class="access-badge access-ok">✅ Lv.1 提出可能</span><span class="access-badge access-go">🔒 Lv.2 講師のGOが必要</span><span class="access-badge access-skip">— Lv.3 Lv.2クリア後</span></div><div class="level-note">まずは <strong>Lv.1（発音記号）</strong>からスタート。基礎の音素をしっかり身につけましょう。<br>添削の中で講師から「次のレベルに進んでOK」とフィードバックがあれば、Lv.2に進めます。</div></div>
+<div class="level-card"><div class="level-header"><div class="level-badge"><span>👂</span><span class="level-name">耳</span></div><span class="cefr-tag">B2</span></div><div class="level-access"><span class="access-badge access-ok">✅ Lv.1 提出可能</span><span class="access-badge access-ok">✅ Lv.2 提出可能</span><span class="access-badge access-skip">— Lv.3 Lv.2クリア後</span></div><div class="level-note"><strong>Lv.1 + Lv.2</strong> の両方に最初から提出できます。<br>ただし、Lv.2の添削で講師から「まずLv.1に戻って基礎を固めましょう」とフィードバックが入る可能性があります。</div></div>
+<div class="level-card"><div class="level-header"><div class="level-badge"><span>👂+</span><span class="level-name">耳+</span></div><span class="cefr-tag">B2–C1</span></div><div class="level-access"><span class="access-badge access-ok">✅ Lv.1 提出可能</span><span class="access-badge access-ok">✅ Lv.2 提出可能</span><span class="access-badge access-ok">✅ Lv.3 提出可能</span></div><div class="level-note"><strong>Lv.1〜Lv.3 すべて</strong>に最初から提出できます。<br>ただし、Lv.3の添削で講師から「Lv.2に戻りましょう」とフィードバックが入る可能性があります。</div></div>
+<div class="level-card"><div class="level-header"><div class="level-badge"><span>👄 🎓</span><span class="level-name">口 / 自走</span></div><span class="cefr-tag">B2–C1</span></div><div class="level-access"><span class="access-badge access-free">💡 Lv.1 任意（基礎確認用）</span><span class="access-badge access-ok">✅ Lv.2 提出可能</span><span class="access-badge access-ok">✅ Lv.3 提出可能</span></div><div class="level-note"><strong>Lv.2 + Lv.3</strong> に提出できます。Lv.1はスキップ可能ですが、基礎を確認したい方は任意で提出もOKです。<br>Lv.3の添削で講師から「Lv.2に戻りましょう」とフィードバックが入る可能性があります。</div></div>
+<div class="how-section"><div class="how-title">🔄 レベルの上げ下げについて</div><ul class="how-list"><li><span class="how-num">1</span><span>レベルアップは<strong>講師の判断</strong>で決まります。普段の添削フィードバックの中で「次のレベルに進んでOK」とお伝えします。</span></li><li><span class="how-num">2</span><span>上のレベルに提出して、講師が「まだ基礎が不十分」と判断した場合は、<strong>下のレベルに戻る</strong>ようお伝えすることがあります。</span></li><li><span class="how-num">3</span><span>これは実力に合った課題に取り組んでいただくためです。<strong>戻ること＝悪いことではありません</strong>。着実にステップアップしていきましょう！</span></li></ul></div>
+<div class="legend"><div class="legend-title">📚 発音添削レベル一覧</div><div class="legend-grid"><div class="legend-item"><div class="lv-icon">🔤</div><div class="lv-label">Lv.1</div><div class="lv-desc">発音記号<br>音素を1つずつ学ぶ</div></div><div class="legend-item"><div class="lv-icon">💬</div><div class="lv-label">Lv.2</div><div class="lv-desc">Clacel Idiom 特訓<br>フレーズで発音を磨く</div></div><div class="legend-item"><div class="lv-icon">📖</div><div class="lv-label">Lv.3</div><div class="lv-desc">音読教材<br>文章レベルで仕上げる</div></div></div></div>
+<div class="important"><div class="important-title">⚠️ 大切なこと</div><div class="important-text">このガイドはあくまで「スタート地点」の目安です。半年間の発音添削を通じて、講師のフィードバックに沿って最適なレベルで練習を進めていきましょう。迷ったときはいつでも講師に相談してください。</div></div>
+</div>
+</body>
+</html>
